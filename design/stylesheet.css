@@ -1,0 +1,68 @@
+body{
+    background-color: hsl(47, 88%, 63%);
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+
+}
+
+.card{
+    width: 390px;
+    height: 510px;
+    border: 2px solid;
+    position: relative;
+    padding: 25px;
+    padding-bottom: 57px;   
+    border-radius: 20px;
+    box-shadow: 10px 10px;
+}
+a:hover{
+    color: hsl(47, 88%, 63%);
+    text-decoration: none;
+}
+
+a{
+    color: hsl(0, 0%, 7%);
+    text-decoration: none;
+}
+
+h1{
+    font-size: 20px;
+    font-weight: 800;
+}
+
+p{
+    position:relative;
+    font-size: 16px;
+    align-content: justified;
+}
+
+p, a, h1{
+    font-family: Figtree;
+} 
+
+.highlight {
+    background-color: hsl(47, 88%, 63%);
+    display: flex;
+    width: 100px;
+    height: 30px;
+    justify-content: center; /* horizontal */
+    align-items: center;     /* vertical */
+    border-radius: 10px;
+}
+
+.highlight p {
+    margin: 0;
+}
+
+.user{
+    font-weight: 500;
+}
+
+.illustration{
+    border-radius: 10px;
+}
